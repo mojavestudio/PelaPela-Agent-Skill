@@ -1,0 +1,5 @@
+{
+  "name": "pelapela",
+  "version": "0.1.0",
+  "description": "Model response tuning for translation work: naturalness, tone, and script guidance, invoked per language pair (e.g. /pela:en-jp friendly kanaonly)."
+}

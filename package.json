@@ -1,0 +1,30 @@
+{
+  "name": "pelapela",
+  "version": "0.1.0",
+  "description": "Model response tuning for translation work — naturalness, tone, and script guidance, as a Claude Code skill and an MCP server for other hosts (ChatGPT included).",
+  "keywords": ["translation", "mcp", "claude-skill", "llm", "prompt-engineering"],
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "pelapela-mcp": "./mcp/index.js"
+  },
+  "files": [
+    "core/",
+    "mcp/",
+    "skills/",
+    ".claude-plugin/",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node mcp/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.23.0"
+  }
+}
