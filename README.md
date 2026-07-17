@@ -1,5 +1,7 @@
 # PelaPela
 
+<img src="assets/logo.png" alt="PelaPela logo" width="120" />
+
 Model response tuning for translation work — naturalness, tone, and script
 guidance, parameterized by language pair. Ships as a Claude Code skill and
 as an MCP server, so the same tuning methodology works in Claude, ChatGPT
