@@ -55,6 +55,26 @@ It exposes one prompt and one tool, both named `pela_translate_tuning`,
 taking `pair` (required), `tone` (optional, default `neutral`), and
 `script` (optional, where the pair supports one).
 
+### Hosted / remote MCP (ChatGPT Apps submission, other remote-only hosts)
+
+`npx pelapela-mcp` above runs over stdio — fine for local hosts (Claude
+Desktop, most CLI agents), but ChatGPT's app directory and some other hosts
+require a public HTTPS `/mcp` endpoint instead. `worker/` has that variant,
+built on Cloudflare Workers + the Agents SDK (`McpAgent`), same
+`pela_translate_tuning` tool, same `core/buildTuning.mjs` source of truth —
+just a different transport.
+
+```bash
+cd worker
+npm install
+npm run dev      # local HTTP test at http://localhost:8788/mcp
+npm run deploy   # publish to your own Cloudflare account
+```
+
+Submitting to ChatGPT's app/plugin directory beyond hosting it is a manual,
+identity-verified process through OpenAI's own submission portal — not
+something this repo can automate.
+
 ## Adding a pair
 
 Everything lives in `core/buildTuning.mjs` — a single `PAIR_NOTES` entry per
