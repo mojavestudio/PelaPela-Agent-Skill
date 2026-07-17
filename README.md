@@ -64,6 +64,8 @@ built on Cloudflare Workers + the Agents SDK (`McpAgent`), same
 `pela_translate_tuning` tool, same `core/buildTuning.mjs` source of truth —
 just a different transport.
 
+**Live:** `https://pelapela-mcp.jess-901.workers.dev/mcp`
+
 ```bash
 cd worker
 npm install
